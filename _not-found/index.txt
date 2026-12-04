@@ -1,22 +1,26 @@
-1:"$Sreact.fragment"
-2:"/shipyard/_next/static/chunks/3m1ey3ae31zl2.js"
-3:I[22016,["$2"],""]
-4:I[39756,["$2"],"default"]
-5:I[37457,["$2"],"default"]
-9:I[97367,["$2"],"OutletBoundary"]
-a:"$Sreact.suspense"
-c:"ViewportBoundary"
-d:I[97367,["$2"],"$c"]
-f:"MetadataBoundary"
-10:I[97367,["$2"],"$f"]
-12:I[68027,["$2"],"default",1]
-:HL["/shipyard/_next/static/chunks/338mn_et-ztcc.css","style"]
-7:X
-8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"container","children":["$","div",null,{"className":"notfound","children":[["$","h1",null,{"className":"notfound-title","children":"Product not found"}],["$","p",null,{"className":"notfound-sub","children":"We could not find that item."}],["$","$L3",null,{"href":"/","className":"back-link","children":"← Back to catalog"}]]}]}],null,["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
-6:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
-0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/shipyard/_next/static/chunks/338mn_et-ztcc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/shipyard/_next/static/chunks/3m1ey3ae31zl2.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"OU16Qa_className","children":[["$","nav",null,{"style":{"display":"flex","justifyContent":"space-between","alignItems":"center","padding":"1rem 2rem","backgroundColor":"#1a1a2e","color":"white"},"children":[["$","$L3",null,{"href":"/","style":{"color":"white","textDecoration":"none","fontSize":"1.5rem","fontWeight":"bold"},"children":"ShipYard"}],["$","$L3",null,{"href":"/","style":{"color":"white","textDecoration":"none"},"children":"Home"}]]}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"container","children":["$","div",null,{"className":"notfound","children":[["$","h1",null,{"className":"notfound-title","children":"Product not found"}],["$","p",null,{"className":"notfound-sub","children":"We could not find that item."}],["$","$L3",null,{"href":"/","className":"back-link","children":"← Back to catalog"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"style":{"backgroundColor":"#1a1a2e","color":"white","textAlign":"center","padding":"2rem","marginTop":"4rem"},"children":["$","p",null,{"children":"© 2026 ShipYard. All rights reserved."}]}]]}]}]]}],"p":false,"v":null},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[["$","link","0",{"rel":"stylesheet","href":"/shipyard/_next/static/chunks/338mn_et-ztcc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"6IvjVldrTV2Lo3t-eAP7h"}
-7:C
-e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-13:I[27201,["$2"],"IconMark"]
-b:null
-11:[["$","title","0",{"children":"ShipYard: Gear for builders, runners, and explorers"}],["$","meta","1",{"name":"description","content":"Premium gear for your next adventure"}],["$","link","2",{"rel":"icon","href":"/shipyard/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L13","3",{}]]
+1:"/shipyard/_next/static/chunks/3m1ey3ae31zl2.js"
+2:"LoadingBoundaryProvider"
+3:I[39756,["$1"],"$2"]
+4:"$Sreact.fragment"
+5:I[22016,["$1"],""]
+6:I[39756,["$1"],"default"]
+7:"/shipyard/_next/static/chunks/1d4w3vr7xr__0.js"
+8:I[8821,["$1","$7"],"default"]
+9:I[37457,["$1"],"default"]
+d:I[97367,["$1"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$1"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$1"],"$13"]
+16:I[68027,["$1"],"default",1]
+:HL["/shipyard/_next/static/chunks/2ql-s5ldb5_r4.css","style"]
+b:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$4","c",{"children":[["$","main",null,{"className":"container","children":["$","div",null,{"className":"notfound","children":[["$","h1",null,{"className":"notfound-title","children":"Product not found"}],["$","p",null,{"className":"notfound-sub","children":"We could not find that item."}],["$","$L5",null,{"href":"/","className":"back-link","children":"← Back to catalog"}]]}]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$4","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":532,"d":{"r":["$","$L3",null,{"loading":[["$","p","l",{"className":"status","children":"Loading ShipYard…"}],[],null],"children":["$","$4","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/shipyard/_next/static/chunks/2ql-s5ldb5_r4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/shipyard/_next/static/chunks/3m1ey3ae31zl2.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"OU16Qa_className","children":[["$","nav",null,{"style":{"display":"flex","justifyContent":"space-between","alignItems":"center","padding":"1rem 2rem","backgroundColor":"#1a1a2e","color":"white"},"children":[["$","$L5",null,{"href":"/","style":{"color":"white","textDecoration":"none","fontSize":"1.5rem","fontWeight":"bold"},"children":"ShipYard"}],["$","$L5",null,{"href":"/","style":{"color":"white","textDecoration":"none"},"children":"Home"}]]}],["$","$L6",null,{"parallelRouterKey":"children","error":"$8","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/shipyard/_next/static/chunks/1d4w3vr7xr__0.js","async":true,"nonce":"$undefined"}]],"template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"container","children":["$","div",null,{"className":"notfound","children":[["$","h1",null,{"className":"notfound-title","children":"Product not found"}],["$","p",null,{"className":"notfound-sub","children":"We could not find that item."}],["$","$L5",null,{"href":"/","className":"back-link","children":"← Back to catalog"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"style":{"backgroundColor":"#1a1a2e","color":"white","textAlign":"center","padding":"2rem","marginTop":"4rem"},"children":["$","p",null,{"children":"© 2026 ShipYard. All rights reserved."}]}]]}]}]]}]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$4","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/shipyard/_next/static/chunks/2ql-s5ldb5_r4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"4QSGk_6S84qUahB8y5eLa"}
+b:C
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+17:I[27201,["$1"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"ShipYard: Gear for builders, runners, and explorers"}],["$","meta","1",{"name":"description","content":"Premium gear for your next adventure"}],["$","link","2",{"rel":"icon","href":"/shipyard/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L17","3",{}]]
