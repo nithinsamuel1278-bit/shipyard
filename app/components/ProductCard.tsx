@@ -8,7 +8,7 @@ export default function ProductCard({ product }: { product: Product }) {
     <Link href={`/products/${product.id}`} className="card">
       <div className="card-art">
         <Image
-          src={product.image}
+          src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${product.image}`}
           alt={product.name}
           width={460}
           height={345}
