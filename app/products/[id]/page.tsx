@@ -7,8 +7,13 @@ export function generateStaticParams() {
   return products.map((product) => ({ id: product.id }));
 }
 
-export default function ProductPage({ params }: { params: { id: string } }) {
-  const product = getProduct(params.id);
+export default async function ProductPage({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}) {
+  const { id } = await params;
+  const product = getProduct(id);
 
   // If the id in the URL matches no product, show the 404 page.
   if (!product) {
