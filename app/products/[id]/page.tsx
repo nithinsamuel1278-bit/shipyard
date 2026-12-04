@@ -6,7 +6,6 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getProduct, products } from "../../data/products";
 
-// Reviews ships in its own chunk and loads on demand.
 const Reviews = dynamic(() => import("./Reviews"), {
   loading: () => <p className="reviews-loading">Loading reviews…</p>,
 });
@@ -50,7 +49,7 @@ export default async function ProductPage({
       <article className="detail">
         <div className="detail-art">
           <Image
-            src={product.image}
+            src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${product.image}`}
             alt={product.name}
             width={920}
             height={690}
