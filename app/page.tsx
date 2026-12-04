@@ -26,7 +26,7 @@ export default function HomePage() {
             <ProductCard
               key={product.id}
               product={product}
-              priority={index < 3}
+              priority={index === 0}
             />
           ))}
         </div>
