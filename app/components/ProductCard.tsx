@@ -3,7 +3,13 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Product } from "../data/products";
 
-export default function ProductCard({ product }: { product: Product }) {
+export default function ProductCard({
+  product,
+  priority = false,
+}: {
+  product: Product;
+  priority?: boolean;
+}) {
   return (
     <Link href={`/products/${product.id}`} className="card">
       <div className="card-art">
@@ -14,6 +20,7 @@ export default function ProductCard({ product }: { product: Product }) {
           height={345}
           className="card-img"
           sizes="(max-width: 560px) 100vw, 230px"
+          priority={priority}
         />
       </div>
       <div className="card-body">

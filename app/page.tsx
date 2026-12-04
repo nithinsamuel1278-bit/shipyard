@@ -22,8 +22,12 @@ export default function HomePage() {
 
         {/* One card per product, straight from the data. */}
         <div className="grid">
-          {products.map((product) => (
-            <ProductCard key={product.id} product={product} />
+                    {products.map((product, index) => (
+            <ProductCard
+              key={product.id}
+              product={product}
+              priority={index < 3}
+            />
           ))}
         </div>
       </section>
