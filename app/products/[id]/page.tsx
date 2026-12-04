@@ -1,80 +1,101 @@
-// app/products/[id]/page.tsx
-import dynamic from "next/dynamic";
-import Image from "next/image";
-import Link from "next/link";
-import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getProduct, products } from "../../data/products";
-
-// Reviews ships in its own chunk and loads on demand.
-const Reviews = dynamic(() => import("./Reviews"), {
-  loading: () => <p className="reviews-loading">Loading reviews…</p>,
-});
+import { products } from "../../data/products";
+import Image from "next/image";
+import { Suspense } from "react";
 
 export function generateStaticParams() {
-  return products.map((product) => ({ id: product.id }));
+  return products.map((product) => ({
+    id: product.id,
+  }));
 }
 
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ id: string }>;
-}): Promise<Metadata> {
-  const { id } = await params;
-  const product = getProduct(id);
-
-  if (!product) return { title: "Product not found | ShipYard" };
-
+  params: { id: string };
+}) {
+  const product = products.find((p) => p.id === params.id);
+  if (!product) {
+    return {
+      title: "Product not found | ShipYard",
+    };
+  }
   return {
     title: `${product.name} | ShipYard`,
-    description: product.tagline,
+    description: product.description,
   };
 }
 
-export default async function ProductPage({
+export default function ProductPage({
   params,
 }: {
-  params: Promise<{ id: string }>;
+  params: { id: string };
 }) {
-  const { id } = await params;
-  const product = getProduct(id);
+  const product = products.find((p) => p.id === params.id);
 
   if (!product) {
     notFound();
   }
 
   return (
-    <main className="container">
-      <Link href="/" className="back-link">← Back to catalog</Link>
-
-      <article className="detail">
-        <div className="detail-art">
-          <Image
-            src={product.image}
-            alt={product.name}
-            width={920}
-            height={690}
-            className="detail-img"
-            priority
-          />
+    <div style={{ padding: "2rem" }}>
+      <div style={{
+        display: "grid",
+        gridTemplateColumns: "1fr 1fr",
+        gap: "3rem",
+        maxWidth: "1200px",
+        margin: "0 auto"
+      }}>
+        <Image
+          src={`/${product.image}`}
+          alt={product.name}
+          width={600}
+          height={600}
+          style={{ width: "100%", height: "auto", borderRadius: "12px" }}
+        />
+        <div>
+          <h1 style={{ fontSize: "2.5rem", marginBottom: "1rem" }}>{product.name}</h1>
+          <p style={{ fontSize: "1.5rem", color: "#16a34a", fontWeight: "bold", marginBottom: "1rem" }}>
+            ${product.price}
+          </p>
+          <p style={{ fontSize: "1.1rem", color: "#555", lineHeight: "1.6", marginBottom: "1.5rem" }}>
+            {product.description}
+          </p>
+          <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
+            <button style={{
+              padding: "0.75rem 2rem",
+              backgroundColor: "#16a34a",
+              color: "white",
+              border: "none",
+              borderRadius: "6px",
+              fontSize: "1rem",
+              cursor: "pointer"
+            }}>
+              Add to Cart
+            </button>
+            <button style={{
+              padding: "0.75rem 2rem",
+              backgroundColor: "#f3f4f6",
+              color: "#333",
+              border: "1px solid #ddd",
+              borderRadius: "6px",
+              fontSize: "1rem",
+              cursor: "pointer"
+            }}>
+              Buy Now
+            </button>
+          </div>
         </div>
-        <div className="detail-body">
-          <span className="card-category">{product.category}</span>
-          <h1 className="detail-name">{product.name}</h1>
-          <p className="detail-tagline">{product.tagline}</p>
-          <span className="detail-price">${product.price}</span>
-          <p className="detail-desc">{product.description}</p>
+      </div>
 
-          <h2 className="detail-specs-title">Specs</h2>
-          <ul className="detail-specs">
-            {product.specs.map((spec) => (
-              <li key={spec}>{spec}</li>
-            ))}
-          </ul>
-        </div>
-      </article>
-
-      <Reviews productId={product.id} />
-    </main>
+      <Suspense fallback={<p>Loading reviews...</p>}>
+        <Reviews productId={product.id} />
+      </Suspense>
+    </div>
   );
+}
+
+async function Reviews({ productId }: { productId: string }) {
+  const ReviewsClient = (await import("./Reviews")).default;
+  return <ReviewsClient productId={productId} />;
 }
