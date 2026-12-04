@@ -47,11 +47,12 @@ export default function ProductPage({
         margin: "0 auto"
       }}>
         <Image
-          src={`/${product.image}`}
+          src={`/${product.image}`} 
           alt={product.name}
           width={600}
           height={600}
           style={{ width: "100%", height: "auto", borderRadius: "12px" }}
+          priority 
         />
         <div>
           <h1 style={{ fontSize: "2.5rem", marginBottom: "1rem" }}>{product.name}</h1>
